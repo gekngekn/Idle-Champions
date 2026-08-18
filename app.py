@@ -80,7 +80,7 @@ def fetch_player_save(user_id: str, user_hash: str):
     payload = {
         "call": "getuserdetails", "user_id": user_id, "hash": user_hash,
         "instance_id": "1", "language_id": "1", "timestamp": "0",
-        "request_id": "0", "network_id": "11", "v": "999"
+        "request_id": "0", "network_id": "25", "v": "999"
     }
     
     # Check multiple load balancers to ensure connection
